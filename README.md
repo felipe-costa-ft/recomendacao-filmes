@@ -41,24 +41,20 @@ recomendacao-filmes/
 
 ## Instalacao
 
-1. Clone o repositorio e acesse a pasta do projeto:
+### Opção 1: Automática (Recomendado)
 
 ```bash
 cd recomendacao-filmes
+bash setup.sh
 ```
 
-2. Crie e ative o ambiente virtual:
+### Opção 2: Manual
 
 ```bash
+cd recomendacao-filmes
 python -m venv .venv
 source .venv/bin/activate
-```
-
-3. Instale as dependencias:
-
-```bash
 pip install -r requirements.txt
-pip install matplotlib jupyter
 ```
 
 ## Como Executar
@@ -66,35 +62,16 @@ pip install matplotlib jupyter
 ### Aplicacao Web (Streamlit)
 
 ```bash
+source .venv/bin/activate
 streamlit run app.py
 ```
-
-A aplicacao abrira no navegador com tres modos de uso:
-
-- **Usuario existente** — selecione um usuario cadastrado e veja recomendacoes baseadas no seu historico
-- **Novo usuario por avaliacoes** — avalie alguns filmes e receba recomendacoes
-- **Novo usuario por perfil** — informe preferencias de genero, publico e formato
 
 ### Notebook Jupyter
 
 ```bash
+source .venv/bin/activate
 jupyter notebook recomendacao_filmes.ipynb
 ```
-
-O notebook abrira no navegador. Execute as celulas sequencialmente (Shift+Enter) para acompanhar o passo a passo:
-
-1. Carregamento e visualizacao dos dados
-2. Tokenizacao dos textos
-3. Construcao do vocabulario
-4. Calculo do TF-IDF com explicacao das formulas
-5. Construcao da matriz TF-IDF
-6. Similaridade de cosseno entre filmes
-7. Construcao do perfil do usuario
-8. Geracao de recomendacoes
-9. Testes com diferentes usuarios
-10. Recomendacao por perfil para novos usuarios
-11. Visualizacao: mapa de calor de similaridade entre filmes
-12. Visualizacao: distribuicao de IDF por termo
 
 ## Tecnologias
 
