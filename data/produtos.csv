@@ -1,0 +1,51 @@
+product_id,nome,genero,publico,formato
+1,The Dark Knight,acao,adulto,live_action
+2,Avengers Endgame,acao,adolescente,live_action
+3,John Wick,acao,adulto,live_action
+4,Mad Max Fury Road,acao,adulto,live_action
+5,Gladiator,acao,adulto,live_action
+6,Superbad,comedia,adolescente,live_action
+7,The Hangover,comedia,adulto,live_action
+8,Mean Girls,comedia,adolescente,live_action
+9,Home Alone,comedia,infantil,live_action
+10,Dumb and Dumber,comedia,adulto,live_action
+11,The Conjuring,terror,adulto,live_action
+12,Hereditary,terror,adulto,live_action
+13,Scream,terror,adolescente,live_action
+14,The Ring,terror,adulto,live_action
+15,Insidious,terror,adulto,live_action
+16,The Notebook,romance,adulto,live_action
+17,Titanic,romance,adolescente,live_action
+18,La La Land,romance,adulto,live_action
+19,Before Sunrise,romance,adulto,live_action
+20,Pride and Prejudice,romance,adulto,live_action
+21,Interstellar,ficcao,adolescente,live_action
+22,Inception,ficcao,adulto,live_action
+23,The Matrix,ficcao,adulto,live_action
+24,Blade Runner 2049,ficcao,adulto,live_action
+25,Arrival,ficcao,adulto,live_action
+26,The Shawshank Redemption,drama,adulto,live_action
+27,Forrest Gump,drama,adolescente,live_action
+28,The Godfather,drama,adulto,live_action
+29,Parasite,drama,adulto,live_action
+30,Whiplash,drama,adulto,live_action
+31,Spider-Man No Way Home,acao,adolescente,live_action
+32,The Batman,acao,adulto,live_action
+33,Rush Hour,comedia,adolescente,live_action
+34,21 Jump Street,comedia,adolescente,live_action
+35,The Babadook,terror,adulto,live_action
+36,Get Out,terror,adulto,live_action
+37,Me Before You,romance,adolescente,live_action
+38,Notting Hill,romance,adulto,live_action
+39,Star Wars A New Hope,ficcao,adolescente,live_action
+40,The Hunger Games,ficcao,adolescente,live_action
+41,A Beautiful Mind,drama,adulto,live_action
+42,The Social Network,drama,adulto,live_action
+43,Pirates of the Caribbean,acao,infantil,live_action
+44,Deadpool,acao,adulto,live_action
+45,The Exorcist,terror,adulto,live_action
+46,Call Me By Your Name,romance,adulto,live_action
+47,Gravity,ficcao,adolescente,live_action
+48,House of Cards (Film),drama,adulto,live_action
+49,The Lord of the Rings,acao,adolescente,live_action
+50,Toy Story,comedia,infantil,animacao
